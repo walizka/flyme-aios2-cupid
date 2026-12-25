@@ -1,0 +1,6 @@
+service vendor.meizu.sensor_aux@1.0-default /odm/bin/hw/vendor.meizu.sensor_aux@1.0-default-service
+    class hal
+    user system
+    group system
+    setenv LD_LIBRARY_PATH /odm/lib64/meizu
+    seclabel u:r:hal_sensors_default:s0

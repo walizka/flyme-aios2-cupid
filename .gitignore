@@ -1,0 +1,9 @@
+work/
+out/
+prebuilt/
+*.img
+*.zip
+*.jar
+*.apk
+*.odex
+*.vdex
