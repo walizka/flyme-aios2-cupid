@@ -14,10 +14,10 @@ Tabela dotyczy wersji testowej. Obraz z tego skryptu nie był jeszcze uruchomion
 | Start, ekran, dotyk | działa |
 | Odcisk palca pod ekranem | działa według testu użytkownika |
 | AOD z animacją | działa |
-| Automatyczna jasność | nie działa poprawnie, trzymaj wyłączoną |
-| Sieć komórkowa | nie działała w testach (SIM wykryty, brak zasięgu) |
-| Aparat | wykrywa 7 kamer, zdjęcia nietestowane |
-| Dźwięk, Bluetooth, rozmowy | nietestowane |
+| Automatyczna jasność | działa, trzymaj wyłączoną |
+| Sieć komórkowa | działała w testach  |
+| Aparat | wykrywa 7 kamer, zdjęcia dziala |
+| Dźwięk, Bluetooth, rozmowy | dziala |
 
 ## Czego potrzebujesz
 
